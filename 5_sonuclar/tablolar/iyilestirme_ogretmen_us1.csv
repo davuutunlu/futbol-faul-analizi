@@ -1,0 +1,10 @@
+sistem,dogruluk,fark_alt,fark_ust,makro_f1,yakalama_kart_yok,yakalama_sari,yakalama_kirmizi
+iskelet,0.4043,0.0,0.0,0.3745,0.4514,0.3836,0.3246
+ogretmen,0.3959,-0.0167,-0.0004,0.3674,0.4443,0.3714,0.3246
+ogretmen_saf,0.3921,-0.0246,0.0002,0.3625,0.4514,0.3596,0.3116
+(kontrol) karisik,0.4022,-0.0089,0.005,0.3724,0.4495,0.3817,0.3217
+(kod kontrolu) lambda0,0.4043,0.0,0.0,0.3745,0.4514,0.3836,0.3246
+ogretmen (kirmizi esitlenmemis),0.3919,-0.0209,-0.0041,0.3653,0.4386,0.3638,0.3362
+ogretmen_saf (kirmizi esitlenmemis),0.3852,-0.0322,-0.0063,0.3579,0.4424,0.3498,0.3203
+(kontrol) karisik (kirmizi esitlenmemis),0.3988,-0.0126,0.0012,0.3702,0.4438,0.3779,0.3261
+(kod kontrolu) lambda0 (kirmizi esitlenmemis),0.4043,0.0,0.0,0.3745,0.4514,0.3836,0.3246

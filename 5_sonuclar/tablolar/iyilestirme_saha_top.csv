@@ -1,0 +1,4 @@
+ozellikler,egitim_n,cd_makro_f1,cd_std_tekrarlar,dogrulama_makro_f1,ilk_cd_fark,ilk_cd_iyi_karistirma,ilk_dg_fark_alt,ilk_dg_fark_ust,ilk_dg_sifir_alti_olasilik,ilk_dg_karari_degisen,onceki_cd_fark,onceki_cd_iyi_karistirma,onceki_dg_fark_alt,onceki_dg_fark_ust,onceki_dg_sifir_alti_olasilik,onceki_dg_karari_degisen
+eski,493,0.3823,0.0123,0.3752,,,,,,,,,,,,
+topa_yakinlik,493,0.3955,0.0144,0.4258,0.0132,16.0,-0.049,0.1467,0.147,24.0,,,,,,
+saha_disi_ve_top,493,0.391,0.0118,0.4478,0.0087,16.0,-0.0283,0.1651,0.067,26.0,-0.0045,9.0,-0.0417,0.0907,0.251,13.0

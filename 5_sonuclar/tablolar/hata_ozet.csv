@@ -1,0 +1,16 @@
+﻿grup,n,lr_hata,lr_hata_orani
+tümü,56,32,0.571
+iç içe ikili,24,14,0.583
+iç içe ikili değil,32,18,0.562
+eksik ölçüm,4,4,1.0
+eksik ölçüm değil,52,28,0.538
+kısa iz,7,5,0.714
+kısa iz değil,49,27,0.551
+ikili uzak,8,5,0.625
+ikili uzak değil,48,27,0.562
+2./3. aday,8,5,0.625
+2./3. aday değil,48,27,0.562
+LR kararsız,29,14,0.483
+LR kararsız değil,27,18,0.667
+hata türü: komşu sınıf,22,22,
+hata türü: uzak sınıf,10,10,

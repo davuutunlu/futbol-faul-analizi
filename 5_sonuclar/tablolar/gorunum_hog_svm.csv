@@ -1,0 +1,2 @@
+yontem,dogruluk,makro_f1,dengeli_dogruluk,makro_kesinlik,makro_duyarlilik,f1_kart_yok,f1_sari,f1_kirmizi,karisiklik,secilen,cd_makro_f1,egitim_dogrulugu
+HOG + SVM,0.461,0.378,0.379,0.475,0.379,0.507,0.472,0.154,"[[17, 15, 1], [15, 17, 0], [2, 8, 1]]","linear, C=0.001",0.34,1.0

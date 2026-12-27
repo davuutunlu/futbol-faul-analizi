@@ -1,0 +1,4 @@
+﻿filtre,kare,kenar_orani_saha,kenar_orani_cim,cizgi_kenar_orani,kare_basina_cizgi,kare_basina_enine,kare_basina_boyuna,cizgisiz_kare,orta_cizgi_kare,ceza_sahasi_kare
+yok,626,0.0263,0.0088,0.2615,7.82,0.58,6.96,9,138,76
+gauss,626,0.0193,0.0049,0.227,7.21,0.54,6.41,14,145,62
+medyan,626,0.0172,0.0041,0.2002,6.33,0.55,5.52,15,133,55

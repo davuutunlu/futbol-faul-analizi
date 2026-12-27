@@ -1,0 +1,4 @@
+﻿kart,pozisyon,min_mesafe_boy,temas_bas,temas_kol,temas_govde,temas_diz,temas_ayak,max_ayak_kalca,min_diz_acisi,max_yaklasma_hizi,max_ayak_hizi,max_egim,egim_artisi,iz_orani
+kart_yok,267,0.074,0.176,0.524,0.33,0.187,0.322,-0.831,111.464,2.96,13.034,34.345,21.553,0.846
+sari,269,0.072,0.13,0.413,0.271,0.305,0.401,-0.765,110.471,2.67,13.6,37.145,24.014,0.846
+kirmizi,89,0.084,0.193,0.455,0.307,0.307,0.432,-0.786,102.043,3.438,12.809,28.577,17.047,0.846

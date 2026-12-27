@@ -1,0 +1,6 @@
+﻿yontem,kare,kisi,poz,eslesen,duyarlilik,kesinlik,faul_karesi,faul_ikisi_noktali,faul_ikisi_orani,faul_gorunur_oran,kare_basina_sn
+parcali_full_ham,50,708,65,52,0.073,0.8,46,0,0.0,0.842,0.24
+kutu_full_ham,50,708,196,152,0.215,0.776,46,2,0.043,0.712,0.52
+kutu_full_clahe,50,708,173,133,0.188,0.769,46,2,0.043,0.777,0.47
+kutu_heavy_ham,50,708,204,152,0.215,0.745,46,2,0.043,0.524,0.76
+kutu_heavy_clahe,50,708,183,138,0.195,0.754,46,2,0.043,0.58,0.71

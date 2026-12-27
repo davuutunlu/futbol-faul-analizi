@@ -1,0 +1,9 @@
+﻿yontem,kare,kisi,kutu,isabet,kacirma,yanlis_alarm,birlesik_kutu,duyarlilik,kesinlik,f1,kare_basina_yanlis_alarm,faul_karesi,faul_ikilisi_isaretsiz_kare,faul_ikisi_bulundu,faul_ayni_kutuda,bire_bir_isabet,bire_bir_f1
+otsu_v1,50,708,1050,623,85,434,46,0.88,0.587,0.704,8.68,46,4,37,26,589,0.67
+otsu,50,708,895,623,85,294,48,0.88,0.672,0.762,5.88,46,4,37,27,583,0.727
+haar_fullbody,50,708,107,79,629,34,10,0.112,0.682,0.192,0.68,46,4,4,4,68,0.167
+haar_fullbody_saha,50,708,84,78,630,12,10,0.11,0.857,0.195,0.24,46,4,4,4,67,0.169
+haar_upperbody,50,708,266,168,540,121,24,0.237,0.545,0.331,2.42,46,4,7,7,136,0.279
+haar_upperbody_saha,50,708,188,164,544,47,24,0.232,0.75,0.354,0.94,46,4,7,7,132,0.295
+yolo,50,708,972,676,32,275,84,0.955,0.717,0.819,5.5,46,4,41,31,660,0.786
+yolo_saha,50,708,725,667,41,45,82,0.942,0.938,0.94,0.9,46,4,39,30,651,0.909

@@ -1,0 +1,15 @@
+# İkinci güvenlik katmanı: disa_aktar.py zaten yalnız izinli dosyaları kopyalar.
+# MVFoul verisi ve ondan üretilen her şey (NDA) depoya girmez.
+*.mp4
+*.avi
+*.mkv
+*.zip
+*.jpg
+*.jpeg
+*.npz
+*.npy
+*.pt
+*.task
+*.db
+__pycache__/
+.disa_aktarim_hedefi

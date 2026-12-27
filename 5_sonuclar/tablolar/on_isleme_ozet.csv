@@ -1,0 +1,5 @@
+﻿kart,n,saha_yok,saha_orani,saha_var,tepe_ton,aday_orani,kontrast_ham,kontrast_esit,kontrast_clahe,kontrast_saha_ham,kontrast_saha_esit,kontrast_saha_clahe,entropi_ham,entropi_esit,entropi_clahe
+kart_yok,270,3,0.752,0.989,44.086,0.048,36.214,73.505,40.251,19.458,59.527,24.774,6.412,6.343,6.98
+sari,270,1,0.784,0.996,43.87,0.049,34.966,73.444,38.751,20.046,60.948,24.949,6.319,6.275,6.901
+kirmizi,90,0,0.786,1.0,44.022,0.053,35.141,73.407,38.623,20.786,61.375,25.475,6.293,6.265,6.882
+TUMU,630,4,0.771,0.994,43.984,0.049,35.526,73.465,39.376,19.902,60.404,24.95,6.355,6.303,6.932

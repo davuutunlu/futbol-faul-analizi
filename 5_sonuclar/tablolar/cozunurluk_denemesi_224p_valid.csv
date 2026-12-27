@@ -1,0 +1,11 @@
+﻿yontem,cozunurluk,kare_sayisi,en_az_1_kisi_%,en_az_2_kisi_%,ort_kisi,gorunur_nokta_%,medyan_kisi_boyu_px
+haar_fullbody,224p,70,10.0,0.0,0.1,,53.0
+haar_fullbody,448p (2x buyutme),70,64.3,31.4,1.06,,38.2
+haar_upperbody,224p,70,34.3,1.4,0.36,,68.5
+haar_upperbody,448p (2x buyutme),70,75.7,48.6,1.49,,19.5
+mediapipe_full,224p,70,1.4,0.0,0.01,81.8,37.0
+mediapipe_full,448p (2x buyutme),70,1.4,0.0,0.01,81.8,37.7
+mediapipe_full_parcali,224p,70,31.4,11.4,0.43,73.2,22.5
+mediapipe_full_parcali,448p (2x buyutme),70,40.0,11.4,0.54,71.5,21.6
+mediapipe_lite,224p,70,4.3,0.0,0.04,81.8,28.5
+mediapipe_lite,448p (2x buyutme),70,4.3,0.0,0.04,81.8,22.8

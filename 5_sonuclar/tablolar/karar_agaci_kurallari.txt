@@ -1,0 +1,12 @@
+ağaç d=2 yaprak>=20
+
+|--- max_egim <= 21.186
+|   |--- iz_orani <= 0.808
+|   |   |--- class: sari
+|   |--- iz_orani >  0.808
+|   |   |--- class: kirmizi
+|--- max_egim >  21.186
+|   |--- max_ayak_kalca <= -0.103
+|   |   |--- class: kart_yok
+|   |--- max_ayak_kalca >  -0.103
+|   |   |--- class: kirmizi

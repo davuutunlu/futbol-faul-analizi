@@ -1,0 +1,16 @@
+deneme,tur,sutun_sayisi,cd_makro_f1,cd_std,dogrulama_makro_f1,sans_ortalamasi,sans_p,grup,katki,katki_esli_std,katki_pozitif_tekrar
+tümü,temel,18,0.377,0.015,0.375,0.312,0.01,,,,
+tümü − temas,cikar,12,0.369,0.015,0.327,,,temas,0.008,0.009,8.0
+yalnız temas,yalniz,6,0.342,0.009,0.39,0.3,0.109,temas,,,
+tümü − aci_yukseklik,cikar,16,0.369,0.014,0.374,,,aci_yukseklik,0.008,0.009,8.0
+yalnız aci_yukseklik,yalniz,2,0.317,0.008,0.344,0.297,0.303,aci_yukseklik,,,
+tümü − hiz,cikar,16,0.384,0.014,0.387,,,hiz,-0.007,0.007,2.0
+yalnız hiz,yalniz,2,0.313,0.01,0.248,0.286,0.184,hiz,,,
+tümü − dusme,cikar,16,0.373,0.011,0.401,,,dusme,0.004,0.009,5.0
+yalnız dusme,yalniz,2,0.275,0.016,0.255,0.289,0.458,dusme,,,
+tümü − iz_kalitesi,cikar,17,0.361,0.012,0.374,,,iz_kalitesi,0.016,0.012,9.0
+yalnız iz_kalitesi,yalniz,1,0.335,0.013,0.396,0.256,0.109,iz_kalitesi,,,
+tümü − eksiklik,cikar,13,0.359,0.01,0.358,,,eksiklik,0.018,0.011,10.0
+yalnız eksiklik,yalniz,5,0.266,0.008,0.246,0.219,0.104,eksiklik,,,
+yalnız faul türü,faul_turu,8,0.43,0.011,0.398,0.282,0.005,,,,
+tümü + faul türü,faul_turu,26,0.481,0.018,0.373,,,,,,
